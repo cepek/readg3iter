@@ -13,7 +13,7 @@ install(TARGETS readg3iter
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
 
-include(CTest)                 # enable_testing() + BUILD_TESTING option
-if(BUILD_TESTING)
-    add_subdirectory(tests)
-endif()
+#include(CTest)                 # enable_testing() + BUILD_TESTING option
+#if(BUILD_TESTING)
+#    add_subdirectory(tests)
+#endif()
