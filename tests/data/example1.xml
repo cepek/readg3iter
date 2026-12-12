@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- placeholder test input: replace with real data -->
+<example>
+  <other>ignored</other>
+  <block id="1">
+first line
+second line
+  </block>
+</example>
