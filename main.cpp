@@ -2,6 +2,7 @@
 #include <iostream>
 #include <string>
 #include <sstream>
+#include <regex>
 
 #include "readg3iterfile.h"
 

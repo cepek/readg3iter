@@ -1,7 +1,6 @@
 #ifndef READG3ITERFILE_H
 #define READG3ITERFILE_H
 
-#include <regex>
 #include <string>
 
 class Readg3iterFile
@@ -19,7 +18,6 @@ private:
     std::string filename_;
     std::string tag_;
     std::string text_;
-    std::regex  re_;
 };
 
 #endif // READG3ITERFILE_H
